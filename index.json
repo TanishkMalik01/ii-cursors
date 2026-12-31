@@ -15,6 +15,20 @@
       "path": "cursors/zorocursor",
       "preview": "cursors/zorocursor/preview.png",
       "pushedAt": "2026-12-31T05:21:11Z"
+    },
+    "jujutsu-kaisen-sukuna-flame-arrow-hand-cursor": {
+      "id": "jujutsu-kaisen-sukuna-flame-arrow-hand-cursor",
+      "name": "Jujutsu-Kaisen-Sukuna-Flame-Arrow-Hand-Cursor",
+      "title": "Jujutsu-Kaisen-Sukuna-Flame-Arrow-Hand-Cursor",
+      "author": "TanishkMalik01",
+      "description": "Jujutsu-Kaisen-Sukuna-Flame-Arrow-Hand-Cursor cursor theme",
+      "version": "1.0.0",
+      "kind": "linux-theme",
+      "itemCount": 0,
+      "hasManifest": false,
+      "path": "cursors/jujutsu-kaisen-sukuna-flame-arrow-hand-cursor",
+      "preview": "cursors/jujutsu-kaisen-sukuna-flame-arrow-hand-cursor/preview.png",
+      "pushedAt": "2026-12-31T05:21:21Z"
     }
   }
 }
